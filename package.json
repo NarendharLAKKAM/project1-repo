@@ -1,0 +1,14 @@
+{
+  "name": "devops-gcp-project",
+  "version": "1.0.0",
+  "description": "Simple Node.js application for DevOps GCP project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Kamala Teck",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
